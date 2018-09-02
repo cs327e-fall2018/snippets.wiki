@@ -2,7 +2,13 @@ Please make sure you have git installed on your MAC or PC before using this guid
 
 ## Cloning a GitHub Repository
 1. To clone a repository from GitHub, navigate to the main page of the repository on GitHub and click on **Clone or download**.
+
+![](https://github.com/cs327e-fall2018/snippets/blob/master/Screenhots/Clone_Download.PNG)
+
 2. Once the dialog box opens, click on the copy button.
+
+![](https://github.com/cs327e-fall2018/snippets/blob/master/Screenhots/Copy_Button.PNG)
+
 3. Next, open Git Bash on Windows or Terminal on Mac.
 4. Navigate to the location you want to clone the repository.
 - To list the files in the current directly, type `ls` and press **Enter**.
@@ -12,6 +18,9 @@ Please make sure you have git installed on your MAC or PC before using this guid
 
 ## Creating README.md
 1. Navigate to the main page of your repository on GitHub and click on Add README.
+
+![](https://github.com/cs327e-fall2018/snippets/blob/master/Screenhots/Add_README.PNG)
+
 2. Once the text editor has opened, you can edit the README to enter your team information as follows:\
 &nbsp;&nbsp;`[INSERT TEAM NAME]`\
 &nbsp;&nbsp;`[INSERT PARTNER ONE'S NAME]`\
@@ -27,6 +36,8 @@ For example:\
 **Please follow the exact format as specified above without any extra editing as we may use automated grading scripts to check for your deatils.**
 
 3. Once you have input all your details, click on **Commit New File** at the bottom of the page.
+
+![](https://github.com/cs327e-fall2018/snippets/blob/master/Screenhots/Commit_New_File.PNG)
 
 ## Committing and Pushing to Repository
 1. To create a commit, navigate to the repository you cloned on your device and add all the desired files you wish to be committed using the `git add` command. For example, `git add cs327e.txt` will add **cs327e.txt** to the commit. If you want to add all the files in the current directory to your commit, you can use `git add .`.
