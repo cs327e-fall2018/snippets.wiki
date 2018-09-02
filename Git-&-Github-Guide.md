@@ -42,7 +42,7 @@ For example:\
 ## Committing and Pushing to Repository
 1. To create a commit, navigate to the repository you cloned on your device and add all the desired files you wish to be committed using the `git add` command. For example, `git add cs327e.txt` will add **cs327e.txt** to the commit. If you want to add all the files in the current directory to your commit, you can use `git add .`.
 2. Next, create the commit using the `git commit` command followed by a short message describing the commit. For example, `git commit -m "First Commit"`.
-3. Once you have created the commit, type `git push` and press **Enter**. At this stage you may be asked yo enter your GitHub username and password. Please enter them when prompted. Note: While entering the password on the command line you will not be able to see asterisks as you normally see in other inputs of password. If you're using Git Bash, a dialog box may open up prompting you for the password.
+3. Once you have created the commit, type `git push` and press **Enter**. At this stage you may be asked to enter your GitHub username and password. Please enter them when prompted. Note: While entering the password on the command line you will not be able to see asterisks as you normally see in other inputs of password. If you're using Git Bash, a dialog box may open up prompting you for the password.
 4. Once the authentication process is done, your commit will be pushed to your repository.
 
 ## Resolving Merge Conflicts
