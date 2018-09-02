@@ -33,7 +33,7 @@ For example:\
 &nbsp;&nbsp;`william.chia@utexas.edu`\
 &nbsp;&nbsp;`Prithvi Chowhan`\
 &nbsp;&nbsp;`chowhan@utexas.edu`\
-**Please follow the exact format as specified above without any extra editing as we may use automated grading scripts to check for your deatils.**
+**Please follow the exact format as specified above without any extra editing as we may use automated grading scripts to check for your details.**
 
 3. Once you have input all your details, click on **Commit New File** at the bottom of the page.
 
