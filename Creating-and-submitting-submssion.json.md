@@ -10,7 +10,8 @@
 3. Next create a file named submission.json and input the following in it:
 ```
 {
-     "commit-id":"[PASTE COMMIT ID HERE]"
+     "commit-id":"[PASTE COMMIT ID HERE]",
+     "project-id":"[PASTE PROJECT ID HERE]"
 }
 ```
 4. Save the file and upload this as your submission to canvas.
