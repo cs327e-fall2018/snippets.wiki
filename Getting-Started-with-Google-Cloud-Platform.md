@@ -1,5 +1,5 @@
 ## Registering for GCP & Creating First Project
-1. Go to [console login for GCP](https://console.cloud.google.com) and login using your gmail account (NOT YOUR UTEXAS ACCOUNT). If your do not have a gmail account please register for one.
+1. Go to [console login for GCP](https://console.cloud.google.com) and log in using your gmail account (NOT YOUR UTEXAS ACCOUNT). If you do not have a gmail account, please register for one.
 2. Once you are logged in, you will see the following. Click on **Try for Free**. (GCP gives you $300 initially as a free trial, which is for your personal use. For the purposes of this class, Google coupon codes will be provided, which can be utilized for the assignment for this class.)
 
 ![](https://github.com/cs327e-fall2018/snippets/blob/master/Screenhots/Google%20Try%20for%20Free.PNG)
