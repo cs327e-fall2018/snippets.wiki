@@ -8,10 +8,10 @@ From your GCP console:
    * service account name: robot
    * role: Project -> Owner
    * check off furnish a private key with key type = JSON
-   * download robot.json to your local machine
+   * download `robot.json` to your local machine
 
 **3. create a Cloud Storage bucket** (Storage -> Browser -> Create Bucket)
-   * bucket name: df-<group name>-<some unique suffix> (bucket names must be unique across all regions)
+   * bucket name: `df-<group name>-<some unique suffix>` (bucket names must be unique across all regions)
    * create these folders in your bucket: staging, temp, output
  
 **4. open Cloud Shell from the top-right-menu** (menu option called Active Google Cloud Shell) 
