@@ -1,4 +1,4 @@
-This guide is for installing and configuring Dataflow for Milestone 7-8 of the Project. 
+This guide is for installing and configuring Apache Beam and Dataflow and will be used for Milestones 7 and 8. 
 
 From your GCP console:
 
