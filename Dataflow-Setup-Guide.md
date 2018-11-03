@@ -1,7 +1,7 @@
 This guide is for installing and configuring Apache Beam and Dataflow and is relevant for the work in Milestones 7 and 8. 
 
 **1. enable the Dataflow API** 
-   * from the GCP Console -> Navigation Menu -> APIs & Services -> Dataflow -> Enable Dataflow API 
+   * GCP Console -> Navigation Menu -> APIs & Services -> Add APIs and Services -> enter Dataflow in the search bar -> click Enable
 
 **2. create new service account** (IAM & admin -> Service accounts -> Create Service Account)
    * service account name: sa-dataflow
