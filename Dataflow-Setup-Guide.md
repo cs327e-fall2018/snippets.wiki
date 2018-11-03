@@ -56,4 +56,4 @@ This guide is for installing and configuring Apache Beam and Dataflow and is rel
    * open your Dataflow console, find the job, and examine the output in the output folder of your storage bucket.
    * if the wordcount job ran successfully, your Dataflow setup is complete. 
 
-**VERY IMPORTANT, PLEASE READ: Cloud Shell is an ephemeral VM, so you'll need to run `pip install --user google-cloud-dataflow` each time you open a new Cloud Shell instance. However, whatever you write to your home directory will be safe because your home directory is on a persistent disk and it gets mounted for you on each Cloud Shell instance that you create.** 
+**VERY IMPORTANT, PLEASE READ:** Cloud Shell uses an ephemeral VM, so you'll need to run `pip install --user google-cloud-dataflow` each time you open a new Cloud Shell instance. However, whatever you write to your home directory will be safe because your home directory is on a persistent disk and it gets mounted for you on each Cloud Shell instance that you create.
