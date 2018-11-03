@@ -2,48 +2,56 @@ This guide is for installing and configuring Apache Beam and Dataflow and will b
 
 From your GCP console:
 
-**1. enable the Dataflow API** (APIs & Services -> Dataflow -> Enable Dataflow API) 
+**1. enable the Dataflow API from the GCP Console** (APIs & Services -> Dataflow -> Enable Dataflow API) 
 
 **2. create new service account** (IAM & admin -> Service accounts -> Create Service Account)
-   * service account name: robot
-   * role: Project -> Owner
-   * check off furnish a private key with key type = JSON
-   * download `robot.json` to your local machine
+   * service account name: sa-dataflow
+   * roles: Dataflow Developer, BigQuery Data Editor, BigQuery Job User, Storage Object Creator, Storage Object Viewer
+   * create key, key type: JSON
+   * rename key file to `sa-dataflow.json`
+   * download `sa-dataflow.json` to your local machine
+   * click Done
 
 **3. create a Cloud Storage bucket** (Storage -> Browser -> Create Bucket)
-   * bucket name: `df-<group name>-<some unique suffix>` (Note: bucket names must be unique across all regions)
-   * create these 3 folders in your bucket: staging, temp, output
+   * bucket name: `<group name>-<some unique suffix>` 
+   * storage class: Regional
+   * location: us-central1
+   * click Create
+   * create 3 folders inside your bucket: staging, temp, output
  
+     Notes:<br/>
+     bucket names must be unique across all regions, that's why you'll add a unique suffix to the name. <br/>
+     the 3 folders, staging, temp, output, are used by the WordCount example to store the output from the program. 
+
 **4. open Cloud Shell from the top-right-menu** (menu option called Active Google Cloud Shell) 
    * upload robot.json to your home directory
-   * in your home directory, create a new file named config with the following 3 lines:<br/>
-     `PROJECT=<project id>`<br/>
-     `BUCKET=gs://<bucket name>`<br/>
-     `GOOGLE_APPLICATION_CREDENTIALS=<home directory>/robot.json`<br/>
+   * in your home directory, create a new file named .bash_profile with the following 3 lines:<br/>
+     export PS1="$ "
+     export `PROJECT_ID="<project id>"`<br/>
+     export `BUCKET="gs://<bucket name>"`<br/>
+     export `GOOGLE_APPLICATION_CREDENTIALS="<home directory>/sa-dataflow.json"`<br/>
 
      Note:<br/>
-     `<project id>` = the ID of your Google Cloud project<br/>
-     `<bucket name>` = the name of your bucket<br/>
+     `<project id>` = your GCP project ID<br/>
+     `<bucket name>` = your bucket name<br/>
    * save and close the file<br/>
-   * run: `source config` on the shell<br/>
-   * in your home directory, create another file named .bash_profile with the following line:<br/>
-     `source config`<br/>
-   * save and close the file<br/>
+   * run: `source .bash_profile` on the shell<br/>
 
 **5. install the apache beam and dataflow libraries**
    * run: `pip install --user google-cloud-dataflow`
 
-**6. test your Dataflow setup by running the Wordcount example**
-   * first, run wordcount on Cloud Shell VM: `python -m apache_beam.examples.wordcount --output wordcount.out`
+**6. test your Apache Beam setup by running the Wordcount example in local mode using the Direct Runner**
+   * `python -m apache_beam.examples.wordcount --output wordcount.out`
    * if you see any errors in stdout, stop and debug. 
-   * open wordcount.out and look at the contents. You should see a list of words along with their frequency. 
-   * second, run wordcount on Dataflow:<br/>
+   * open `wordcount.out-00000-of-00001` and examine the output
+
+**6. test your Dataflow setup by running the Wordcount example in distributed mode using the Dataflow Runner**
     `python -m apache_beam.examples.wordcount \`<br/>
-     `--project $PROJECT \`<br/>
+     `--project $PROJECT_ID \`<br/>
      `--runner DataflowRunner \`<br/>
      `--staging_location $BUCKET/staging \`<br/>
      `--temp_location $BUCKET/temp \`<br/>
-     `--output $BUCKET/results/output`<br/> 
+     `--output $BUCKET/output`<br/> 
    * open your Dataflow console, find the job, and examine the output in the output folder of your storage bucket.
    * if the wordcount job ran successfully, your Dataflow setup is complete. 
 
