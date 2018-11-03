@@ -1,6 +1,4 @@
-This guide is for installing and configuring Apache Beam and Dataflow and will be used for Milestones 7 and 8. 
-
-From your GCP console:
+This guide is for installing and configuring Apache Beam and Dataflow and is relevant for the work in Milestones 7 and 8. 
 
 **1. enable the Dataflow API from the GCP Console** (APIs & Services -> Dataflow -> Enable Dataflow API) 
 
