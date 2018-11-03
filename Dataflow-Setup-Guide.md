@@ -18,7 +18,7 @@ This guide is for installing and configuring Apache Beam and Dataflow and is rel
    * click Create
    * create 3 folders inside your bucket: staging, temp, output
  
-   Note:<br/>
+   Note:
    - bucket names are unique on GCP, that's why you'll need to add a unique suffix to your group 
    name. <br/>
    - the 3 folders, staging, temp, output, are used by the WordCount example to store the output from the program. 
