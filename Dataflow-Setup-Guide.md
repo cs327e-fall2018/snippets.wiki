@@ -17,9 +17,10 @@ This guide is for installing and configuring Apache Beam and Dataflow and is rel
    * click Create
    * create 3 folders inside your bucket: staging, temp, output
  
-     Notes:<br/>
-     bucket names must be unique across all regions, that's why you'll add a unique suffix to the name. <br/>
-     the 3 folders, staging, temp, output, are used by the WordCount example to store the output from the program. 
+   Notes:<br/>
+   bucket names are unique on GCP, that's why you'll need to add a unique suffix to your group 
+   name. <br/>
+   the 3 folders, staging, temp, output, are used by the WordCount example to store the output from the program. 
 
 **4. open Cloud Shell from the top-right-menu** (menu option called Active Google Cloud Shell) 
    * upload robot.json to your home directory
@@ -29,11 +30,12 @@ This guide is for installing and configuring Apache Beam and Dataflow and is rel
      export `BUCKET="gs://<bucket name>"`<br/>
      export `GOOGLE_APPLICATION_CREDENTIALS="<home directory>/sa-dataflow.json"`<br/>
 
-     Note:<br/>
-     `<project id>` = your GCP project ID<br/>
-     `<bucket name>` = your bucket name<br/>
    * save and close the file<br/>
    * run: `source .bash_profile` on the shell<br/>
+
+   Note:<br/>
+   `<project id>` = your GCP project ID<br/>
+   `<bucket name>` = your bucket name<br/>
 
 **5. install the apache beam and dataflow libraries**
    * run: `pip install --user google-cloud-dataflow`
