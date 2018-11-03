@@ -1,6 +1,7 @@
 This guide is for installing and configuring Apache Beam and Dataflow and is relevant for the work in Milestones 7 and 8. 
 
-**1. enable the Dataflow API from the GCP Console** (APIs & Services -> Dataflow -> Enable Dataflow API) 
+**1. enable the Dataflow API** 
+   * from the GCP Console -> Navigation Menu -> APIs & Services -> Dataflow -> Enable Dataflow API 
 
 **2. create new service account** (IAM & admin -> Service accounts -> Create Service Account)
    * service account name: sa-dataflow
@@ -17,10 +18,10 @@ This guide is for installing and configuring Apache Beam and Dataflow and is rel
    * click Create
    * create 3 folders inside your bucket: staging, temp, output
  
-   Notes:<br/>
-   bucket names are unique on GCP, that's why you'll need to add a unique suffix to your group 
+   Note:<br/>
+   - bucket names are unique on GCP, that's why you'll need to add a unique suffix to your group 
    name. <br/>
-   the 3 folders, staging, temp, output, are used by the WordCount example to store the output from the program. 
+   - the 3 folders, staging, temp, output, are used by the WordCount example to store the output from the program. 
 
 **4. open Cloud Shell from the top-right-menu** (menu option called Active Google Cloud Shell) 
    * upload robot.json to your home directory
