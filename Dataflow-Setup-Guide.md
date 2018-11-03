@@ -5,7 +5,7 @@ This guide is for installing and configuring Apache Beam and Dataflow and is rel
 
 **2. create new service account** (IAM & admin -> Service accounts -> Create Service Account)
    * service account name: sa-dataflow
-   * roles: Dataflow Developer, BigQuery Data Editor, BigQuery Job User, Storage Object Creator, Storage Object Viewer
+   * roles: Dataflow Admin, BigQuery Data Editor, BigQuery Job User, Storage Object Creator, Storage Object Viewer
    * create key, key type: JSON
    * rename key file to `sa-dataflow.json`
    * download `sa-dataflow.json` to your local machine
