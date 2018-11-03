@@ -46,14 +46,15 @@ This guide is for installing and configuring Apache Beam and Dataflow and is rel
    * if you see any errors in stdout, stop and debug. 
    * open `wordcount.out-00000-of-00001` and examine the output
 
-**6. test your Dataflow setup by running the Wordcount example in distributed mode using the Dataflow Runner**
+**7. test your Dataflow setup by running the Wordcount example in distributed mode using the Dataflow Runner**
     `python -m apache_beam.examples.wordcount \`<br/>
      `--project $PROJECT_ID \`<br/>
      `--runner DataflowRunner \`<br/>
      `--staging_location $BUCKET/staging \`<br/>
      `--temp_location $BUCKET/temp \`<br/>
      `--output $BUCKET/output`<br/> 
-   * open your Dataflow console, find the job, and examine the output in the output folder of your storage bucket.
-   * if the wordcount job ran successfully, your Dataflow setup is complete. 
+   * open your Dataflow console, find the running job, and examine the job details. 
+   * open your GCS console, go to your bucket, open the 3 folders and view the contents of the files. 
+   * if the wordcount job completed successfully, your Dataflow setup is complete. 
 
 **VERY IMPORTANT, PLEASE READ:** Cloud Shell uses an ephemeral VM, so you'll need to run `pip install --user google-cloud-dataflow` each time you open a new Cloud Shell instance. However, your home directory on Cloud Shell uses a persistent disk and it gets mounted for you on each new Cloud Shell instance. Therefore, whatever you write to your home directory is safe. 
