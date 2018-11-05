@@ -24,7 +24,7 @@ This guide is for installing and configuring Apache Beam and Dataflow and is rel
    - the 3 folders, staging, temp, output, are used by the WordCount example to store the output from the program. 
 
 **4. open Cloud Shell from the top-right-menu** (menu option called Active Google Cloud Shell) 
-   * upload robot.json to your home directory
+   * upload sa-dataflow.json to your home directory
    * in your home directory, create a new file named .bash_profile with the following 3 lines:<br/>
      export PS1="$ "<br/>
      export `PROJECT_ID="<project id>"`<br/>
