@@ -20,7 +20,7 @@
 10. Next, click on the burger menu on the top left in the navigating bar and select **IAM & admin** and navigate to the **IAM** menu.
 11. Click on **Add** to add the instructor account as an editor to your project.
 ![](https://github.com/cs327e-fall2018/snippets/blob/master/Screenhots/Add%20CS327E.PNG)
-12. Paste **cs327e.fall2018@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Editor** role to this email ID.
+12. Paste **cs327e.fall2018@gmail.com** in the **New Members** input box. Under **Role**, select **Project** and assign the **Project Owner** role to this email ID.
 
 ![](https://github.com/cs327e-fall2018/snippets/blob/master/Screenhots/Add%20role.PNG)
 
